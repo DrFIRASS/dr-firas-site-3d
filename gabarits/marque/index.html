@@ -1,0 +1,85 @@
+<!doctype html>
+<!-- GABARIT MARQUE. Chaque élément marqué data-exemple contient un texte d'exemple : le réécrire pour le client, puis retirer l'attribut.
+     Retirer toute partie sans contenu réel (réalisations, questions). La publication refuse les data-exemple restants. -->
+<html lang="fr" class="film-visible">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-exemple>Nom, ce que fait l'entreprise à Ville</title>
+<meta name="description" content="Une phrase de 120 à 155 caractères : ce que fait l'entreprise, pour qui, et où." data-exemple>
+<meta property="og:title" content="Nom de l'entreprise" data-exemple>
+<meta property="og:image" content="film/accueil-bureau.jpg">
+<meta name="theme-color" content="#150c0a">
+<link rel="icon" href="sources/logo.svg" type="image/svg+xml">
+<link rel="preload" href="polices/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="film.js"></script>
+</head>
+<body>
+<a class="passer" href="#suite">Aller au contenu</a>
+<header class="entete">
+  <a class="entete-marque" href="#accueil" data-exemple><!-- coller ici le SVG du logo, sans attribut fill --> Nom</a>
+  <nav aria-label="Principal"><a href="#realisations">Réalisations</a><a href="#methode">Méthode</a><a href="#questions">Questions</a></nav>
+  <a class="bouton" href="#contact">Parler du projet</a>
+</header>
+
+<main>
+<section class="film" data-film="film/film.json" aria-label="Présentation">
+  <div class="film-scene"><img class="film-affiche" src="film/debut-bureau.jpg" alt=""><video muted playsinline preload="auto" aria-hidden="true" tabindex="-1"></video></div>
+  <div class="film-plans">
+    <article class="plan" id="accueil" data-plan="accueil"><div class="plan-texte">
+      <h1 data-exemple>La phrase que vos clients retiendront</h1>
+      <p data-exemple>Qui vous êtes, ce que vous faites et pour qui, en deux lignes.</p>
+      <a class="bouton" href="#contact">Parler du projet</a>
+    </div></article>
+    <article class="plan" id="service-1" data-plan="service-1"><div class="plan-texte"><h2 data-exemple>Premier service</h2><p data-exemple>Ce que le client obtient, concrètement.</p></div></article>
+    <article class="plan" id="service-2" data-plan="service-2"><div class="plan-texte"><h2 data-exemple>Deuxième service</h2><p data-exemple>Ce que le client obtient, concrètement.</p></div></article>
+    <article class="plan" id="service-3" data-plan="service-3"><div class="plan-texte"><h2 data-exemple>Troisième service</h2><p data-exemple>Ce que le client obtient, concrètement.</p></div></article>
+    <article class="plan" id="service-4" data-plan="service-4"><div class="plan-texte"><h2 data-exemple>Quatrième service</h2><p data-exemple>Ce que le client obtient, concrètement.</p></div></article>
+  </div>
+  <nav class="bande" aria-label="Plans du film"><i class="bande-tete"></i>
+    <a href="#accueil">Accueil</a><a href="#service-1" data-exemple>Service 1</a><a href="#service-2" data-exemple>Service 2</a><a href="#service-3" data-exemple>Service 3</a><a href="#service-4" data-exemple>Service 4</a>
+  </nav>
+</section>
+
+<div id="suite"></div>
+<section class="partie realisations" id="realisations">
+  <h2 data-exemple>Des projets réels, fournis par le client</h2>
+  <ul>
+    <li data-exemple><h3>Nom du projet</h3><p>Le besoin et ce qui a été livré.</p><span>2026</span></li>
+    <li data-exemple><h3>Nom du projet</h3><p>Le besoin et ce qui a été livré.</p><span>2026</span></li>
+    <li data-exemple><h3>Nom du projet</h3><p>Le besoin et ce qui a été livré.</p><span>2025</span></li>
+  </ul>
+</section>
+
+<section class="partie methode sans-haut" id="methode">
+  <figure><img src="images/detail.jpg" width="1200" height="1500" loading="lazy" alt="Détail du logo en verre fumé" data-exemple></figure>
+  <div>
+    <h2 data-exemple>Comment se passe un projet</h2>
+    <ol>
+      <li><div data-exemple><h3>Première étape</h3><p>Ce qui se passe et ce que le client reçoit.</p></div></li>
+      <li><div data-exemple><h3>Deuxième étape</h3><p>Ce qui se passe et ce que le client reçoit.</p></div></li>
+      <li><div data-exemple><h3>Troisième étape</h3><p>Ce qui se passe et ce que le client reçoit.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="partie questions" id="questions">
+  <h2 data-exemple>Avant de nous écrire</h2>
+  <div>
+    <details data-exemple><summary>Une vraie question de client ?</summary><p>Une réponse courte et vraie.</p></details>
+    <details data-exemple><summary>Une autre question ?</summary><p>Une réponse courte et vraie.</p></details>
+  </div>
+</section>
+
+<section class="partie contact" id="contact">
+  <picture><source media="(max-aspect-ratio: 4/5)" srcset="images/contact-mobile.jpg"><img src="images/contact.jpg" width="1920" height="1200" loading="lazy" alt=""></picture>
+  <h2 data-exemple>Racontez-nous votre projet</h2>
+  <p data-exemple>Ce qui se passe après le message : qui répond, et sous quel délai si le client l'a donné.</p>
+  <a class="bouton" href="mailto:adresse@exemple.fr" data-exemple>Écrire à adresse@exemple.fr</a>
+</section>
+</main>
+<footer class="pied"><span data-exemple>Nom, Ville</span><a href="#accueil">Revenir en haut</a></footer>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "parcours": "marque",
+  "nom": "",
+  "mode": "decouverte",
+  "ambiance": "or",
+  "logo": "sources/logo.svg",
+  "plans": [
+    { "id": "accueil", "duree": 5 },
+    { "id": "service-1", "duree": 4 },
+    { "id": "service-2", "duree": 4 },
+    { "id": "service-3", "duree": 4 },
+    { "id": "service-4", "duree": 4 }
+  ],
+  "vues": [
+    { "az": -14, "el": 2.5, "dist": 8.2, "tour": -30, "y": -0.3, "decalage": 0.17, "mobile": { "az": -4 } },
+    { "az": -7, "el": 4, "dist": 6.3, "tour": -4, "y": -0.22, "decalage": 0.2 },
+    { "az": -30, "el": 9, "dist": 3.3, "tour": 4, "x": -0.55, "y": 0.55, "decalage": 0.18, "ouverture": 0.03 },
+    { "az": 14, "el": 2, "dist": 4.2, "tour": 38, "x": 0.3, "y": 0.15, "decalage": 0.27, "ouverture": 0.03, "mobile": { "dist": 5.6, "x": 0.1, "y": -0.1 } },
+    { "az": 11, "el": 3, "dist": 4.3, "tour": -14, "x": 0.25, "y": -0.85, "decalage": 0.22, "ouverture": 0.02, "mobile": { "dist": 5.6, "x": 0.05, "y": -0.35 } },
+    { "az": 5, "el": 3, "dist": 7.4, "tour": 20, "y": -0.3, "decalage": 0.18 }
+  ],
+  "images": [
+    { "nom": "detail", "largeur": 1200, "hauteur": 1500, "vue": { "az": -24, "el": 5, "dist": 3.9, "tour": 8, "x": -0.35, "y": 0.02, "ouverture": 0.03, "instant": 60 } },
+    { "nom": "contact", "largeur": 1920, "hauteur": 1200, "vue": { "az": -5, "el": 2.2, "dist": 13, "tour": -24, "y": 0.9, "decalage": 0.24, "instant": 260 } },
+    { "nom": "contact-mobile", "largeur": 900, "hauteur": 1400, "vue": { "az": -4, "el": 2.2, "dist": 9.5, "tour": -24, "y": -0.2, "instant": 260 } }
+  ]
+}

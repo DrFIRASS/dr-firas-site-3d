@@ -1,0 +1,29 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Rendu 3D</title>
+<link rel="icon" href="data:,">
+<style>html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="module">
+import { Studio, camera } from './studio.js';
+import { decorMarque } from './marque.js';
+import { decorProduit } from './produit.js';
+const q = new URLSearchParams(location.search);
+try {
+  const site = await (await fetch(q.get('site') ?? '../site.json')).json();
+  site.logo &&= new URL('../' + site.logo, location.href).href;
+  if (site.objet) site.objet = new URL('../' + site.objet, location.href).href;
+  const studio = new Studio({ largeur: +q.get('l') || 1280, hauteur: +q.get('h') || 720, ...(site.rendu ?? {}), passes: +q.get('passes') || 12 });
+  const decor = site.parcours === 'marque' ? await decorMarque(studio, site) : await decorProduit(studio, site);
+  // En vertical, le bloc « mobile » d'une vue remplace ses réglages.
+  const portrait = (+q.get('l') || 1280) < (+q.get('h') || 720), adapte = (v) => (portrait && v.mobile ? { ...v, ...v.mobile } : v), vues = site.vues.map(adapte);
+  const defaut = { az: 0, el: 0, dist: 6, x: 0, y: 0, z: 0, focale: 38, ouverture: 0, tour: 0, etat: 0, decalage: 0, hauteur: 0 };
+  const lire = (type) => studio.renderer.domElement.toDataURL(type, 0.96);
+  window.film = (n, ips) => {
+    const t = n / ips; studio.image(decor, camera(vues, site.plans, t), { numero: n * 24 / ips, bouge: (d) => camera(vues, site.plans, t + d), duree: 0.5 / ips });
+    return lire('image/jpeg');
+  };
+  window.photo = (vue, finition) => { if (finition) decor.finition?.(finition); studio.image(decor, { ...defaut, ...adapte(vue) }, { numero: vue.instant ?? 0 }); return lire('image/png'); };
+  window.duree = site.plans.reduce((s, p) => s + p.duree, 0);
+  window.pret = true;
+} catch (e) { window.erreur = String(e.stack ?? e); throw e; }
+</script>

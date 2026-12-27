@@ -1,0 +1,34 @@
+{
+  "parcours": "produit",
+  "nom": "",
+  "mode": "decouverte",
+  "theme": "clair",
+  "objet": "scene3d/objets/produit.js",
+  "finition": "",
+  "plans": [
+    { "id": "accueil", "duree": 4, "arrivee": 0.6 },
+    { "id": "ouverture", "duree": 5, "arrivee": 0.6 },
+    { "id": "detail-1", "duree": 4, "arrivee": 0.6 },
+    { "id": "detail-2", "duree": 4, "arrivee": 0.6 },
+    { "id": "detail-3", "duree": 4, "arrivee": 0.6 },
+    { "id": "ensemble", "duree": 4, "arrivee": 0.6 }
+  ],
+  "vues": [
+    { "az": 30, "el": 14, "dist": 4.6, "y": 0.5, "etat": 0, "decalage": 0.16 },
+    { "az": 38, "el": 12, "dist": 4.4, "y": 0.5, "etat": 0, "decalage": 0.17 },
+    { "az": 26, "el": 12, "dist": 6.4, "y": 0.42, "etat": 1, "decalage": 0.15, "mobile": { "dist": 7.6 } },
+    { "az": 24, "el": 2, "dist": 2.9, "y": 0.35, "z": 0.75, "etat": 1, "ouverture": 0.03, "decalage": 0.2 },
+    { "az": -24, "el": 8, "dist": 3.2, "y": 0.6, "z": 0.7, "etat": 1, "ouverture": 0.025, "decalage": 0.2 },
+    { "az": -150, "el": 34, "dist": 4.6, "y": 0.6, "z": -0.2, "etat": 1, "ouverture": 0.03, "decalage": 0.18 },
+    { "az": -180, "el": 86, "dist": 7.4, "y": 0.5, "etat": 1, "decalage": 0.16 }
+  ],
+  "images": [
+    { "nom": "angle-face", "largeur": 1920, "hauteur": 1080, "vue": { "az": 0, "el": 6, "dist": 5.4, "y": 0.5, "etat": 1 } },
+    { "nom": "angle-profil", "largeur": 1920, "hauteur": 1080, "vue": { "az": 90, "el": 8, "dist": 5.4, "y": 0.5, "etat": 1 } },
+    { "nom": "angle-arriere", "largeur": 1920, "hauteur": 1080, "vue": { "az": 180, "el": 12, "dist": 5.4, "y": 0.5, "etat": 1 } },
+    { "nom": "angle-dessus", "largeur": 1920, "hauteur": 1080, "vue": { "az": 0, "el": 86, "dist": 6.2, "y": 0.5, "etat": 1 } },
+    { "nom": "finition-1", "largeur": 1920, "hauteur": 1080, "finition": "", "vue": { "az": 32, "el": 18, "dist": 5, "y": 0.45, "etat": 1 } },
+    { "nom": "finition-2", "largeur": 1920, "hauteur": 1080, "finition": "", "vue": { "az": 32, "el": 18, "dist": 5, "y": 0.45, "etat": 1 } },
+    { "nom": "finition-3", "largeur": 1920, "hauteur": 1080, "finition": "", "vue": { "az": 32, "el": 18, "dist": 5, "y": 0.45, "etat": 1 } }
+  ]
+}

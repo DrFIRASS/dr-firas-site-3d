@@ -1,0 +1,81 @@
+<!doctype html>
+<!-- GABARIT PRODUIT. Chaque élément marqué data-exemple contient un texte d'exemple : le réécrire pour le client, puis retirer l'attribut.
+     Aucun chiffre inventé : une donnée non fournie s'écrit « À CONFIRMER ». La publication refuse les data-exemple restants. -->
+<html lang="fr" class="film-visible">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-exemple>Produit, ce que c'est en quelques mots</title>
+<meta name="description" content="Une phrase de 120 à 155 caractères : le produit, son usage, sa différence." data-exemple>
+<meta property="og:title" content="Nom du produit" data-exemple>
+<meta property="og:image" content="film/accueil-bureau.jpg">
+<meta name="theme-color" content="#dfe1e5">
+<link rel="icon" href="data:,">
+<link rel="preload" href="polices/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="film.js"></script>
+</head>
+<body>
+<a class="passer" href="#fiche">Aller au contenu</a>
+<header class="entete">
+  <a class="entete-marque" href="#accueil" data-exemple>Marque</a>
+  <nav aria-label="Principal"><a href="#fiche">Fiche technique</a><a href="#angles">Angles</a><a href="#finitions">Finitions</a></nav>
+  <a class="bouton" href="#commande">Commander</a>
+</header>
+
+<main>
+<section class="film" data-film="film/film.json" aria-label="Présentation du produit">
+  <div class="film-scene"><img class="film-affiche" src="film/debut-bureau.jpg" alt=""><video muted playsinline preload="auto" aria-hidden="true" tabindex="-1"></video></div>
+  <div class="film-plans">
+    <article class="plan" id="accueil" data-plan="accueil"><div class="plan-texte"><h1 data-exemple>Produit</h1><p data-exemple>Ce que c'est et pourquoi on le veut, en deux lignes.</p><a class="bouton" href="#commande">Commander</a></div></article>
+    <article class="plan" id="ouverture" data-plan="ouverture"><div class="plan-texte"><h2 data-exemple>Le geste principal du produit</h2><p data-exemple>Ce qui se passe à l'image, et ce que cela change pour l'utilisateur.</p></div></article>
+    <article class="plan" id="detail-1" data-plan="detail-1"><div class="plan-texte"><h2 data-exemple>Premier point fort</h2><p data-exemple>Une donnée fournie par le client.</p></div></article>
+    <article class="plan" id="detail-2" data-plan="detail-2"><div class="plan-texte"><h2 data-exemple>Deuxième point fort</h2><p data-exemple>Une donnée fournie par le client.</p></div></article>
+    <article class="plan" id="detail-3" data-plan="detail-3"><div class="plan-texte"><h2 data-exemple>Troisième point fort</h2><p data-exemple>Une donnée fournie par le client.</p></div></article>
+    <article class="plan" id="ensemble" data-plan="ensemble"><div class="plan-texte"><h2 data-exemple>La vue d'ensemble</h2><p data-exemple>Une phrase qui amène vers la fiche technique.</p></div></article>
+  </div>
+  <nav class="bande" aria-label="Plans du film"><i class="bande-tete"></i>
+    <a href="#accueil">Accueil</a><a href="#ouverture" data-exemple>Ouverture</a><a href="#detail-1" data-exemple>Détail 1</a><a href="#detail-2" data-exemple>Détail 2</a><a href="#detail-3" data-exemple>Détail 3</a><a href="#ensemble" data-exemple>Ensemble</a>
+  </nav>
+</section>
+
+<section class="partie fiche" id="fiche">
+  <h2>Fiche technique</h2>
+  <dl>
+    <div data-exemple><dt>Caractéristique</dt><dd>À CONFIRMER</dd></div>
+    <div data-exemple><dt>Caractéristique</dt><dd>À CONFIRMER</dd></div>
+    <div data-exemple><dt>Caractéristique</dt><dd>À CONFIRMER</dd></div>
+  </dl>
+</section>
+
+<section class="partie choix sans-haut" id="angles" data-choix>
+  <h2 data-exemple>Sous tous les angles</h2>
+  <div class="choix-scene"><img data-vue src="images/angle-face.jpg" width="1920" height="1080" loading="lazy" alt="Le produit vu de face" data-exemple></div>
+  <div class="choix-boutons">
+    <button type="button" aria-pressed="true" data-image="images/angle-face.jpg" data-alt="Le produit vu de face">Face</button>
+    <button type="button" aria-pressed="false" data-image="images/angle-profil.jpg" data-alt="Le produit vu de profil">Profil</button>
+    <button type="button" aria-pressed="false" data-image="images/angle-arriere.jpg" data-alt="Le produit vu de l'arrière">Arrière</button>
+    <button type="button" aria-pressed="false" data-image="images/angle-dessus.jpg" data-alt="Le produit vu du dessus">Dessus</button>
+  </div>
+</section>
+
+<section class="partie choix sans-haut" id="finitions" data-choix>
+  <h2 data-exemple>Choisissez la finition</h2>
+  <div class="choix-scene"><img data-vue src="images/finition-1.jpg" width="1920" height="1080" loading="lazy" alt="Première finition" data-exemple></div>
+  <div class="choix-boutons">
+    <button type="button" aria-pressed="true" data-image="images/finition-1.jpg" data-exemple>Finition 1</button>
+    <button type="button" aria-pressed="false" data-image="images/finition-2.jpg" data-exemple>Finition 2</button>
+    <button type="button" aria-pressed="false" data-image="images/finition-3.jpg" data-exemple>Finition 3</button>
+  </div>
+</section>
+
+<section class="partie commande" id="commande">
+  <h2 data-exemple>Commander Produit</h2>
+  <div><p class="prix" data-exemple>À CONFIRMER</p><p data-exemple>Contenu de la boîte, livraison et garantie, si le client les a donnés.</p></div>
+  <a class="bouton" href="mailto:adresse@exemple.fr" data-exemple>Commander par email</a>
+</section>
+</main>
+<footer class="pied"><span data-exemple>Marque, Ville</span><a href="#accueil">Revenir en haut</a></footer>
+</body>
+</html>
